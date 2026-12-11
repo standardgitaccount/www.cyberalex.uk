@@ -4,19 +4,19 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Alex · Cyber Security &amp; IT</title>
-<meta name="description" content="First Class BSc (Hons) Computer Security graduate who has completed an MSc in Cyber Security, Risk and Resilience at the University of South Wales National Cyber Security Academy. Open to IT, infrastructure, cyber security, GRC and data protection roles.">
+<meta name="description" content="First Class BSc (Hons) Computer Security graduate who has completed an MSc in Cyber Security, Risk and Resilience at the University of South Wales National Cyber Security Academy.">
 <link rel="canonical" href="https://cyberalex.uk/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="cyberalex.uk">
 <meta property="og:title" content="Alex · Cyber Security &amp; IT">
-<meta property="og:description" content="First Class Computer Security graduate with a newly completed MSc, open to IT, infrastructure and cyber security roles. Practical skills in penetration testing, incident response and data protection.">
+<meta property="og:description" content="First Class Computer Security graduate with an MSc in Cyber Security, Risk and Resilience. Practical skills in penetration testing, incident response and data protection.">
 <meta property="og:url" content="https://cyberalex.uk/">
 <meta property="og:image" content="https://cyberalex.uk/og-cover.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Alex · Cyber Security &amp; IT">
-<meta name="twitter:description" content="First Class Computer Security graduate with a newly completed MSc, open to IT, infrastructure and cyber security roles. Practical skills in penetration testing, incident response and data protection.">
+<meta name="twitter:description" content="First Class Computer Security graduate with an MSc in Cyber Security, Risk and Resilience. Practical skills in penetration testing, incident response and data protection.">
 <meta name="twitter:image" content="https://cyberalex.uk/og-cover.jpg">
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
@@ -74,7 +74,7 @@
   .btn--ghost:hover{background:rgba(236,232,225,.06);border-color:var(--paper)}
 
   /* Highlights strip */
-  .highlights{display:grid;grid-template-columns:repeat(3,1fr);margin:clamp(2.5rem,6vh,3.5rem) 0 0;padding:0;list-style:none;
+  .highlights{display:grid;grid-template-columns:repeat(2,1fr);margin:clamp(2.5rem,6vh,3.5rem) 0 0;padding:0;list-style:none;
     border-top:1px solid var(--hair);border-bottom:1px solid var(--hair)}
   .highlights li{padding:1.3rem 1.25rem 1.3rem 0}
   .highlights li+li{padding-left:1.25rem;border-left:1px solid var(--hair-soft)}
@@ -134,7 +134,8 @@
   .grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:clamp(1.1rem,2.5vw,1.75rem)}
 
   /* Profile */
-  .profile{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:clamp(2rem,5vw,4rem);align-items:start}
+  .profile{display:grid;grid-template-columns:minmax(0,1fr)}
+  .profile-content{max-width:44rem}
   .profile-content p{margin:0 0 1.2rem;color:var(--paper-soft)}
   .profile-content .lead{font-size:1.12em;color:var(--paper)}
   .facts{margin:0;padding:clamp(1.4rem,2.5vw,1.8rem);list-style:none;border:1px solid var(--hair);border-radius:var(--radius);background:var(--ink-raised)}
@@ -221,6 +222,22 @@
   .modules .merit{color:#e0a23a}
   .modules .pass{color:var(--paper-soft)}
   .modules .pend{color:var(--paper-dim)}
+  .modules li.mod-li{display:block;padding:0}
+  .mod summary{list-style:none;cursor:pointer;display:flex;align-items:baseline;gap:.7rem;padding:.32rem 0}
+  .mod summary::-webkit-details-marker{display:none}
+  .mod summary::before{content:"";flex:0 0 auto;width:.38rem;height:.38rem;border-right:1.5px solid var(--paper-dim);border-bottom:1.5px solid var(--paper-dim);
+    transform:translateY(-1px) rotate(-45deg);transition:transform .25s var(--ease),border-color .2s}
+  .mod[open] summary::before{transform:translateY(-3px) rotate(45deg);border-color:var(--accent)}
+  .mod summary:hover,.mod[open] summary{color:var(--paper)}
+  .mod summary:focus-visible{outline:1px solid var(--accent);outline-offset:2px}
+  .mod__name{flex:1 1 auto}
+  .mod__body{margin:.2rem 0 .8rem 1.08rem;font-size:.86rem;line-height:1.55;color:var(--paper-dim)}
+  .mod__body a{color:var(--paper)}
+  .mod__body p{margin:0 0 .55rem}
+  .mod__body p:last-child{margin-bottom:0}
+  .mod__skills{color:var(--paper-mute)}
+  .mod__skills span{display:block;font-family:var(--mono);font-size:.7rem;letter-spacing:.02em;color:var(--accent);margin-bottom:.15rem}
+  @media (prefers-reduced-motion:no-preference){.mod[open] .mod__body{animation:drop .35s var(--ease)}}
 
   /* Outside work */
   .grid-hobby{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:clamp(1.1rem,2.5vw,1.75rem)}
@@ -322,7 +339,6 @@
     <li class="nav__logo"><a href="#top" aria-label="Back to top"><img src="logo.png" alt="" width="32" height="32"></a></li>
     <li><a href="#profile">About</a></li>
     <li><a href="#education">Education</a></li>
-    <!--li><a href="#experience">Experience</a></li-->
     <li><a href="#projects">Projects</a></li>
     <li><a href="#skills">Skills</a></li>
     <li><a href="#leadership">Leadership</a></li>
@@ -334,7 +350,7 @@
 <header class="masthead wrap" id="top">
   <p class="eyebrow">cyberalex.uk</p>
   <h1 class="wordmark">Hi, I'm Alex.</h1>
-  <p class="tagline">I have a First in Computer Security from the University of South Wales and I've just finished an MSc in Cyber Security, Risk and Resilience. Now I'm looking for work experience or a first role in IT or cyber security to start my career.</p>
+  <p class="tagline">I have a First in Computer Security and an MSc with Distinction in Cyber Security, Risk and Resilience, both from the University of South Wales.</p>
   <div class="hero-actions">
     <button type="button" class="btn" onclick="openContact()">Get in touch</button>
     <a class="btn btn--ghost" href="#projects">View projects</a>
@@ -342,8 +358,7 @@
   </div>
   <ul class="highlights" aria-label="At a glance">
     <li><strong>First Class</strong><span>BSc (Hons) Computer Security</span></li>
-    <li><strong>MSc</strong><span>Cyber Security, Risk &amp; Resilience</span></li>
-    <li><strong>Available now</strong><span>Remote across the UK, or in person locally</span></li>
+    <li><strong>Distinction</strong><span>MSc Cyber Security, Risk &amp; Resilience</span></li>
   </ul>
 </header>
 
@@ -364,16 +379,7 @@
           <p>I've led a four person pen test team from the first client meeting to the final report, directed a five person incident response team through a live cyber drill, and attacked a vulnerable Windows machine from start to finish in a lab. My MSc dissertation produced a privacy tool whose labels matched a manual review on 23 of 24 criteria.</p>
 
           <p>Alongside my studies I was elected course rep three years running and mentored first year students, and I run my own Linux servers.</p>
-
-          <p>I'm looking for work experience or a first role in a SOC, IT or GRC team, where I can put these skills to work and keep learning.</p>
         </div>
-
-        <ul class="facts" aria-label="Key details">
-          <li><span class="k">Looking for</span><span class="v">Work experience or a first role in IT support, infrastructure, cyber security, GRC or data protection</span></li>
-          <li><span class="k">Work preference</span><span class="v">Remote roles anywhere in the UK, or in person roles within commuting distance (location shared on request)</span></li>
-          <li><span class="k">Availability</span><span class="v">Available immediately</span></li>
-          <li><span class="k">Driving</span><span class="v">Full UK manual licence · own transport</span></li>
-        </ul>
       </div>
     </div>
   </section>
@@ -432,13 +438,34 @@
           <div class="modules">
             <p class="modules__year">Modules</p>
             <ul>
-              <li>Networking Technologies<span class="dist">Distinction</span></li>
-              <li>Leadership and Transformational Change in a Digital Era<span class="dist">Distinction</span></li>
-              <li>Crisis and Operational Resilience<span class="merit">Merit</span></li>
-              <li>Protecting Critical National Infrastructure<span class="pass">Pass</span></li>
-              <li>Legislation, Risk and Governance<span class="dist">Distinction</span></li>
-              <li>Security Management and Incident Response<span class="dist">Distinction</span></li>
-              <li>MSc Dissertation Project<span class="dist">Distinction</span></li>
+              <li class="mod-li"><details class="mod" name="msc-modules">
+                <summary><span class="mod__name">Networking Technologies</span><span class="dist">Distinction</span></summary>
+                <div class="mod__body"><p>I designed a secure network for a hospital after a denial of service attack disrupted a pathology analyser and delayed blood test results. I split the network into separate zones for clinical systems, pathology, wireless medical devices and infrastructure, placed intrusion detection sensors across them, and sent their alerts securely to a remote security operations centre. I built and tested the design in Cisco Packet Tracer, and compared wireless options for medical devices before recommending enterprise WiFi.</p><p class="mod__skills"><span>Skills</span>Network design and segmentation, intrusion detection, secure monitoring for a SOC, wireless security, Cisco Packet Tracer</p></div>
+              </details></li>
+              <li class="mod-li"><details class="mod" name="msc-modules">
+                <summary><span class="mod__name">Leadership and Transformational Change in a Digital Era</span><span class="dist">Distinction</span></summary>
+                <div class="mod__body"><p>A reflective report on leading secure digital change. I compared the NIST Cybersecurity Framework with the NCSC Cyber Assessment Framework using real case studies, applied transformational leadership theory through Microsoft's culture change under Satya Nadella, and treated security failures as design problems using user centred design. I also reflected on organising our group's work for the module, and our group's boardroom pitch to executives received full marks.</p><p class="mod__skills"><span>Skills</span>Leading change, NIST CSF and NCSC CAF, user centred design, presenting strategy to executives, teamwork</p></div>
+              </details></li>
+              <li class="mod-li"><details class="mod" name="msc-modules">
+                <summary><span class="mod__name">Crisis and Operational Resilience</span><span class="merit">Merit</span></summary>
+                <div class="mod__body"><p>I reviewed a data centre's business continuity from an internal auditor's point of view, in a scenario where a storm flood led to a fire and a full outage. I applied risk assessment, business impact analysis and disaster recovery planning to the scenario, linked them to ISO 22301 and ISO 22316, and assessed governance, risk appetite and crisis communication.</p><p class="mod__skills"><span>Skills</span>Business continuity, risk assessment, business impact analysis, disaster recovery, governance and risk appetite, crisis communication</p></div>
+              </details></li>
+              <li class="mod-li"><details class="mod" name="msc-modules">
+                <summary><span class="mod__name">Protecting Critical National Infrastructure</span><span class="pass">Pass</span></summary>
+                <div class="mod__body"><p>I investigated unauthorised remote access to an engineering workstation at a petrochemical plant, where files that control industrial processes had been changed. Using the GRFICSv2 industrial control system lab, I assessed the OT network design, recommended firewall rules and preventative controls based on least privilege and zone based access, and mapped a simulated attack to the attacker's tactics, techniques and procedures.</p><p class="mod__skills"><span>Skills</span>OT and industrial control system security, critical infrastructure risk and resilience, firewall rules, attack analysis</p></div>
+              </details></li>
+              <li class="mod-li"><details class="mod" name="msc-modules">
+                <summary><span class="mod__name">Legislation, Risk and Governance</span><span class="dist">Distinction</span></summary>
+                <div class="mod__body"><p>A recorded 10 minute professional discussion, with slides, on UK and EU cyber law, risk and governance, and a written reflection on two activities. In a Hydra exercise I worked through the unsorted evidence from a legal case, weighing whether each side's claims were actually supported. I also put a question to the Information Commissioner's Office on whether the UK GDPR test for international data transfers differs from the EU's in practice. Their answer was that the two mean the same thing.</p><p class="mod__skills"><span>Skills</span>UK and EU cyber law, UK GDPR, the legal duties of organisations, IT governance, explaining complex legal ideas clearly</p></div>
+              </details></li>
+              <li class="mod-li"><details class="mod" name="msc-modules">
+                <summary><span class="mod__name">Security Management and Incident Response</span><span class="dist">Distinction</span></summary>
+                <div class="mod__body"><p>I investigated a set of Microsoft Defender alert logs, mapping them to 68 MITRE ATT&amp;CK techniques and then focusing on the 25 behind confirmed, high severity incidents. The findings included phishing, credential dumping, DCSync, pass the hash, Kerberos ticket abuse, RDP lateral movement, suspicious mailbox forwarding rules and attempts to disable Defender. I verified malicious files and domains with VirusTotal and recommended fixes aligned with the NCSC Cyber Assessment Framework.</p><p class="mod__skills"><span>Skills</span>Incident investigation, log analysis, MITRE ATT&amp;CK, verifying indicators of compromise, incident response planning</p></div>
+              </details></li>
+              <li class="mod-li"><details class="mod" name="msc-modules">
+                <summary><span class="mod__name">MSc Dissertation Project</span><span class="dist">Distinction</span></summary>
+                <div class="mod__body"><p>Privacy nutrition labels for UK web users: a browser extension that turns a website's privacy policy into a standard label, with every claim linked back to the policy. <a href="#projects">Read more in Projects</a>.</p><p class="mod__skills"><span>Skills</span>Research design, surveys and interviews, building and evaluating a working tool, presenting and defending the work at a viva</p></div>
+              </details></li>
             </ul>
           </div>
         </article>
@@ -446,79 +473,7 @@
     </div>
   </section>
 
-  <!-- ============ EXPERIENCE ============ -
-  <section id="experience" class="set" style="--accent:#3fcf7f" aria-labelledby="s-experience">
-    <div class="set__inner wrap">
-      <header class="chapter reveal">
-        <h2 class="chapter__title" id="s-experience">Practical Experience <span class="chapter__note">(university)</span></h2>
-      </header>
-
-      <div class="grid-3 reveal">
-
-        <article class="card">
-          <p class="card__kicker">MSc · Critical Infrastructure</p>
-          <h3>OT Security Assessment</h3>
-          <p>I investigated unauthorised remote access to an engineering workstation at a petrochemical plant, using the GRFICSv2 industrial control system lab.</p>
-          <ul class="ticks">
-            <li>Assessed the OT network for remote access exposure, weak authentication, over permissive firewalls and missing logging</li>
-            <li>Wrote firewall rules and preventative controls for the engineering workstation</li>
-            <li>Mapped a simulated attack to the attacker's tactics, techniques and procedures</li>
-          </ul>
-        </article>
-
-        <article class="card">
-          <p class="card__kicker">MSc · Network Design</p>
-          <h3>Hospital Intrusion Detection</h3>
-          <p>I designed a network intrusion detection system for a hospital's medical devices, after a denial of service attack disrupted a pathology analyser.</p>
-          <ul class="ticks">
-            <li>Segmented the hospital network and placed the detection sensors</li>
-            <li>Sent alerts securely to a remote security operations centre</li>
-            <li>Compared wireless options for medical devices and covered DNS and DHCP security</li>
-          </ul>
-        </article>
-
-        <article class="card">
-          <p class="card__kicker">BSc · Team Lead</p>
-          <h3>Penetration Testing Engagement</h3>
-          <p>I led our four person team through a full pen test for a mock client played by a tutor, from the first meeting to the final report. We ran it like a real engagement, suits and ties included.</p>
-          <ul class="ticks">
-            <li>Led the first client meeting to agree the scope, then the interim presentation and the final report, and was commended by the tutor for my pacing</li>
-            <li>Drafted the service contract and NDA, and was the team's main point of contact for the client</li>
-            <li>Presented our reconnaissance of the client's network: Nmap, Nessus and OpenVAS scans, scored with CVSS</li>
-            <li>Allocated work across the team and managed deadlines</li>
-            <li>Wrote the final report in plain English for the client, a company director with no technical background</li>
-          </ul>
-        </article>
-
-        <article class="card">
-          <p class="card__kicker">BSc · Group Director</p>
-          <h3>Incident Response Cyber Drill</h3>
-          <p>A live cyber drill in the university's Hydra suite. Our five person incident response team handled a breach at a bank after customer data turned up online, and I was group director.</p>
-          <ul class="ticks">
-            <li>Directed the team's discussion, decisions and timing as five injects came in</li>
-            <li>Wrote our incident response playbook with the team, covering malware, ransomware, denial of service, phishing and unauthorised access</li>
-            <li>Traced the attack through the logs afterwards: a root SSH login, cron job persistence, a known distcc exploit (CVE-2004-2687) and access to HR files</li>
-            <li>Checked the attacker IPs on VirusTotal and recommended fixes, from SSH hardening to better monitoring</li>
-          </ul>
-        </article>
-
-        <article class="card">
-          <p class="card__kicker">BSc · Ethical Hacking</p>
-          <h3>Attacking a Vulnerable Windows Machine</h3>
-          <p>I attacked a deliberately vulnerable Windows 7 machine from Kali Linux in an isolated lab, then mapped every step to the Cyber Kill Chain.</p>
-          <ul class="ticks">
-            <li>Scanned it with Nmap and Nessus and documented 14 vulnerabilities, each with its severity and fix</li>
-            <li>Bypassed VNC authentication with Metasploit (CVE-2006-2369) to take control, then escalated to administrator</li>
-            <li>Reached the attack's objectives: accessed the sensitive files, then deployed ransomware to show the impact</li>
-            <li>Recommended patching, VNC hardening and network controls to stop it happening again</li>
-            <li>In a separate assessment, used Burp Suite to intercept and change live web requests, and Ghidra to repair a broken decompiled function and crack a password protected program</li>
-          </ul>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  -- ============ PROJECTS ============ -->
+  <!-- ============ PROJECTS ============ -->
   <section id="projects" class="set" style="--accent:#9fb0bd" aria-labelledby="s-projects">
     <div class="set__inner wrap">
       <header class="chapter reveal">
@@ -618,32 +573,36 @@
 
       <div class="skills-grid reveal">
         <details class="skill">
-          <summary><span class="skill__kicker">Governance</span><span class="skill__title">Privacy, Risk &amp; Compliance</span><span class="skill__teaser">UK GDPR, risk, resilience</span><span class="skill__chev" aria-hidden="true"></span></summary>
+          <summary><span class="skill__kicker">Governance</span><span class="skill__title">Privacy, Risk &amp; Compliance</span><span class="skill__teaser">UK GDPR, cyber law, risk, resilience</span><span class="skill__chev" aria-hidden="true"></span></summary>
           <div class="skill__body"><ul class="ticks">
             <li>UK GDPR &amp; Data Protection Act 2018</li>
+            <li>UK and EU cyber law, and the legal duties of organisations</li>
             <li>International data transfers: asked the ICO directly how the UK's test compares with the EU's</li>
             <li>Risk assessment &amp; business impact analysis</li>
-            <li>Business continuity planning &amp; crisis management</li>
+            <li>Business continuity, crisis management &amp; risk appetite</li>
             <li>Operational technology &amp; critical national infrastructure security</li>
           </ul></div>
         </details>
         <details class="skill">
-          <summary><span class="skill__kicker">Frameworks</span><span class="skill__title">Standards &amp; Frameworks</span><span class="skill__teaser">NCSC CAF, NIST, ISO 22301, Cyber Essentials</span><span class="skill__chev" aria-hidden="true"></span></summary>
+          <summary><span class="skill__kicker">Frameworks</span><span class="skill__title">Standards &amp; Frameworks</span><span class="skill__teaser">NCSC CAF, NIST CSF, MITRE ATT&amp;CK, ISO 22301</span><span class="skill__chev" aria-hidden="true"></span></summary>
           <div class="skill__body"><ul class="ticks">
             <li>NCSC CAF &amp; NIST CSF, critically evaluated against each other</li>
-            <li>ISO 22301, used to write a business continuity plan</li>
+            <li>NCSC CAF, used to shape recommendations after an incident</li>
+            <li>MITRE ATT&amp;CK, used to map a real incident from alert logs</li>
+            <li>ISO 22301 &amp; ISO 22316, used to review a data centre's business continuity</li>
             <li>Mock Cyber Essentials assessment in class</li>
-            <li>Familiar with ISO/IEC 27001 &amp; MITRE ATT&amp;CK</li>
+            <li>Familiar with ISO/IEC 27001</li>
           </ul></div>
         </details>
         <details class="skill">
-          <summary><span class="skill__kicker">Defensive</span><span class="skill__title">Security Operations</span><span class="skill__teaser">Incident response, log analysis, playbooks</span><span class="skill__chev" aria-hidden="true"></span></summary>
+          <summary><span class="skill__kicker">Defensive</span><span class="skill__title">Security Operations</span><span class="skill__teaser">Incident investigation, ATT&amp;CK, playbooks</span><span class="skill__chev" aria-hidden="true"></span></summary>
           <div class="skill__body"><ul class="ticks">
-            <li>Incident response in a live cyber drill</li>
+            <li>Investigating Microsoft Defender alerts, from 68 ATT&amp;CK techniques down to the 25 behind confirmed incidents</li>
+            <li>Directing incident response in a live cyber drill</li>
             <li>Tracing an attack through system logs</li>
-            <li>Checking attacker IPs with VirusTotal</li>
+            <li>Checking IPs, files &amp; domains with VirusTotal</li>
             <li>Writing incident response playbooks</li>
-            <li>Network intrusion detection design</li>
+            <li>Designing network intrusion detection for a hospital</li>
           </ul></div>
         </details>
         <details class="skill">
@@ -653,6 +612,7 @@
             <li>Cyber Kill Chain methodology</li>
             <li>Reconnaissance, exploitation &amp; privilege escalation</li>
             <li>Windows security assessment</li>
+            <li>Mapping an attack to the attacker's tactics, techniques &amp; procedures</li>
             <li>Classical &amp; symmetric ciphers, cryptanalysis</li>
           </ul></div>
         </details>
@@ -662,9 +622,10 @@
             <li>Windows Server: Active Directory &amp; user accounts</li>
             <li>Running my own Linux servers with Docker</li>
             <li>Virtual machines &amp; isolated lab networks (VMware)</li>
-            <li>Basic Cisco router, switch &amp; VLAN setup</li>
+            <li>Network segmentation with VLANs, designed &amp; tested in Cisco Packet Tracer</li>
+            <li>Wireless security for medical devices</li>
             <li>TCP/IP, DNS &amp; DHCP</li>
-            <li>Least privilege &amp; patching</li>
+            <li>Least privilege, firewall rules &amp; patching</li>
           </ul></div>
         </details>
         <details class="skill">
@@ -677,21 +638,23 @@
           </ul></div>
         </details>
         <details class="skill">
-          <summary><span class="skill__kicker">Tools</span><span class="skill__title">Security Toolkit</span><span class="skill__teaser">Wireshark, Nmap, Metasploit, Burp, Nessus</span><span class="skill__chev" aria-hidden="true"></span></summary>
+          <summary><span class="skill__kicker">Tools</span><span class="skill__title">Security Toolkit</span><span class="skill__teaser">Nmap, Metasploit, Burp, Nessus, Ghidra</span><span class="skill__chev" aria-hidden="true"></span></summary>
           <div class="skill__body"><ul class="ticks">
-            <li>Wireshark &amp; Nmap</li>
-            <li>Ghidra (reverse engineering)</li>
+            <li>Nmap, Nessus &amp; OpenVAS</li>
             <li>Metasploit &amp; Burp Suite</li>
-            <li>Nessus</li>
+            <li>Ghidra (reverse engineering)</li>
+            <li>Kali Linux</li>
+            <li>Cisco Packet Tracer</li>
+            <li>GRFICSv2 industrial control system lab</li>
+            <li>Wireshark</li>
             <li>Autopsy (digital forensics)</li>
-            <li>Kali Linux &amp; Cisco Packet Tracer</li>
           </ul></div>
         </details>
         <details class="skill">
           <summary><span class="skill__kicker">Development</span><span class="skill__title">Programming</span><span class="skill__teaser">C++, basic Python, LLM integration</span><span class="skill__chev" aria-hidden="true"></span></summary>
           <div class="skill__body"><ul class="ticks">
-            <li>C++ (secure programming module)</li>
-            <li>Basic Python (cryptography module)</li>
+            <li>C++</li>
+            <li>Basic Python</li>
             <li>Browser extension with LLM integration</li>
           </ul></div>
         </details>
@@ -700,7 +663,9 @@
           <div class="skill__body"><ul class="ticks">
             <li>Penetration test &amp; incident reports</li>
             <li>Explaining technical risk to a non technical client</li>
-            <li>Client scoping interviews &amp; presentations</li>
+            <li>Client scoping meetings &amp; presentations</li>
+            <li>Boardroom strategy pitch to executives, with full marks</li>
+            <li>Recorded professional discussion on cyber law</li>
             <li>c.16,000 word MSc &amp; c.10,000 word BSc dissertations</li>
             <li>Planning &amp; Gantt charts, waterfall &amp; iterative</li>
             <li>Taking formal minutes</li>
@@ -900,6 +865,15 @@
   contact.querySelector('.modal__close').addEventListener('click',function(){contact.close();});
   contact.addEventListener('click',function(e){ if(e.target.closest('.modal__panel')) return; contact.close(); });
   contact.addEventListener('close',function(){ document.getElementById('c-email').textContent=''; });
+</script>
+<script>
+/* Only one MSc module open at a time (fallback for browsers without details name support) */
+document.querySelectorAll('details.mod').forEach(function(d){
+  d.addEventListener('toggle',function(){
+    if(!d.open)return;
+    document.querySelectorAll('details.mod[open]').forEach(function(o){if(o!==d)o.open=false;});
+  });
+});
 </script>
 </body>
 </html>
